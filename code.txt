@@ -1,0 +1,12 @@
+on contact form field, find isPhoneNo field like this [tel* isPhoneNo yada yada yada"]
+
+make sure:
+- maxlength:13
+- add this to the field : autocomplete:tel (MUST INCLUDE)
+
+then below it, put <small style="font-size: 10px; margin-top: -10px; display: block; margin-left: 5px;color:white;">E.g. MY - 1234567890, INTL - 1234567890123</small> (need to play around with CSS code a bit due to light/dark background)
+
+input will be like this:
+
+[tel* isPhoneNo minlength:5 maxlength:13 class:form-control autocomplete:tel placeholder "Phone*"]
+<small style="font-size: 10px; margin-top: -10px; display: block; margin-left: 5px;color:white;">E.g. MY - 1234567890, INTL - 1234567890123</small>

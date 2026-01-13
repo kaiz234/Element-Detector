@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Site Element Helper List",
+  "description": "Internal site helper to inspect page metadata, CF7 forms, and enquiry sections.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "*://*.bac.edu.my/*",
+    "*://*.iact.edu.my/*",
+    "*://*.baccollege.edu.my/*",
+    "*://*.unimy.edu.my/*",
+    "*://*.reliance.edu.my/*",
+    "*://*.veritas.edu.my/*",
+    "*://*.bac.edu.sg/*",
+    "*://*.giveback.my/*",
+    "*://*.hrdacademy.asia/*",
+    "*://*.courseadvisor.asia/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+    "*://*.bac.edu.my/*",
+    "*://*.iact.edu.my/*",
+    "*://*.baccollege.edu.my/*",
+    "*://*.unimy.edu.my/*",
+    "*://*.reliance.edu.my/*",
+    "*://*.veritas.edu.my/*",
+    "*://*.bac.edu.sg/*",
+    "*://*.giveback.my/*",
+    "*://*.hrdacademy.asia/*",
+    "*://*.courseadvisor.asia/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
